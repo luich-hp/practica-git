@@ -10,3 +10,5 @@ TEXTO EQUIVOCADO
 - tarea a medias (borrador)
 -Revisar la documentacion de github
 -tarea mia 2
+-Tarea de la compañera 2
+
