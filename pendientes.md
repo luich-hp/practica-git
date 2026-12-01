@@ -13,3 +13,4 @@ TEXTO EQUIVOCADO
 -Tarea de la compañera 2
 
 2
+borrador
