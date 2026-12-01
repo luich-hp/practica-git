@@ -1,4 +1,7 @@
+HEAD
 # Lista de pendientes (versión A)
+# Pendientes del proyecto (versión B)
+-version-b
 -crear mi cuenta de github
 -aprender git
 -aprender git
