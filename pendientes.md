@@ -3,3 +3,4 @@
 -aprender git
 -aprender git
 -crear mi cuenta de github
+TEXTO EQUIVOCADO
