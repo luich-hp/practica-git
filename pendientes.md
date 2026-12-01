@@ -8,3 +8,4 @@ HEAD
 -crear mi cuenta de github
 TEXTO EQUIVOCADO
 - tarea a medias (borrador)
+-Revisar la documentacion de github
