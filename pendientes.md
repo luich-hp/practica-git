@@ -9,3 +9,4 @@ HEAD
 TEXTO EQUIVOCADO
 - tarea a medias (borrador)
 -Revisar la documentacion de github
+-Tarea de la compañera 2
