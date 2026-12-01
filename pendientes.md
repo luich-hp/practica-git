@@ -12,3 +12,4 @@ TEXTO EQUIVOCADO
 -tarea mia 2
 -Tarea de la compañera 2
 
+2
