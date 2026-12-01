@@ -1,4 +1,4 @@
-#mi lista de pendientes
+# Lista de pendientes (versión A)
 -crear mi cuenta de github
 -aprender git
 -aprender git
