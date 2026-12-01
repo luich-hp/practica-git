@@ -4,3 +4,4 @@
 -aprender git
 -crear mi cuenta de github
 TEXTO EQUIVOCADO
+- tarea a medias (borrador)
